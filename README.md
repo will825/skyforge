@@ -1,4 +1,4 @@
-# 🚀 SkyForge — Space Intelligence Dashboard
+#  SkyForge — Space Intelligence Dashboard
 
 A full-stack space data dashboard that brings NASA feeds, live ISS tracking, solar system visualizations, and more into one sleek mission-control UI.
 
@@ -20,7 +20,7 @@ A full-stack space data dashboard that brings NASA feeds, live ISS tracking, sol
 | ![Asteroids](docs/screenshots/asteroids.png) | ![Light Pollution](docs/screenshots/light-pollution.png) |
 | **Launch Tracker** — Live SpaceX countdowns | **3D Solar System** — Interactive orrery |
 | ![Launches](docs/screenshots/launches.png) | ![Solar System](docs/screenshots/solar-system.png) |
-| **Control Station** — 🔴 Launch sequence | |
+| **Control Station** —  Launch sequence | |
 | ![Control Station](docs/screenshots/control-station.png) | |
 
 ---
@@ -41,7 +41,7 @@ A full-stack space data dashboard that brings NASA feeds, live ISS tracking, sol
 | **Meteors** | Next meteor shower with peak date and intensity |
 | **Star Chart** | Current night-sky star chart for your location |
 | **Space News** | Latest space news via Spaceflight News API |
-| **Control Station** | 🔴 Big red launch button with rocket animation |
+| **Control Station** |  Big red launch button with rocket animation |
 
 ---
 
