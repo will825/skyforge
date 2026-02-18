@@ -6,9 +6,22 @@ A full-stack space data dashboard that brings NASA feeds, live ISS tracking, sol
 
 ## Screenshots
 
-| Dashboard | Solar System | Control Station |
-|-----------|-------------|-----------------|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Solar System](docs/screenshots/solar-system.png) | ![Control Station](docs/screenshots/control-station.png) |
+| | |
+|---|---|
+| **APOD** — Astronomy Picture of the Day | **Sky Above Me** — Tonight's planets & constellations |
+| ![APOD](docs/screenshots/apod.png) | ![Sky Above Me](docs/screenshots/sky-above-me.png) |
+| **Space Weather** — Live Kp index & aurora forecast | **ISS Live** — Real-time orbit map & telemetry |
+| ![Space Weather](docs/screenshots/space-weather.png) | ![ISS Live](docs/screenshots/iss-live.png) |
+| **ISS Passes** — Upcoming flyover predictions | **Satellites** — Hubble, Tiangong & more |
+| ![ISS Passes](docs/screenshots/iss-passes.png) | ![Satellites](docs/screenshots/satellites.png) |
+| **Meteor Showers** — Annual shower calendar | **Moon** — Phase, illumination & events |
+| ![Meteor Showers](docs/screenshots/meteor-showers.png) | ![Moon](docs/screenshots/moon.png) |
+| **Asteroids** — Near-Earth Objects radar | **Light Pollution** — Bortle scale for your location |
+| ![Asteroids](docs/screenshots/asteroids.png) | ![Light Pollution](docs/screenshots/light-pollution.png) |
+| **Launch Tracker** — Live SpaceX countdowns | **3D Solar System** — Interactive orrery |
+| ![Launches](docs/screenshots/launches.png) | ![Solar System](docs/screenshots/solar-system.png) |
+| **Control Station** — 🔴 Launch sequence | |
+| ![Control Station](docs/screenshots/control-station.png) | |
 
 ---
 
@@ -57,7 +70,7 @@ A full-stack space data dashboard that brings NASA feeds, live ISS tracking, sol
 ## Quickstart (Docker — recommended)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/skyforge.git
+git clone https://github.com/will825/skyforge.git
 cd skyforge
 
 # Copy the env template and add your NASA key
