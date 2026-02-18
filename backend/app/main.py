@@ -28,6 +28,11 @@ def _startup() -> None:
     init_db()
 
 
+@app.get("/")
+def root() -> dict[str, str]:
+    return {"status": "ok", "app": "SkyForge Space Intelligence", "docs": "/docs"}
+
+
 @app.get("/health")
 def health() -> dict[str, str]:
     return {"status": "ok"}

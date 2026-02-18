@@ -4,6 +4,14 @@ A full-stack space data dashboard that brings NASA feeds, live ISS tracking, sol
 
 ---
 
+## Screenshots
+
+| Dashboard | Solar System | Control Station |
+|-----------|-------------|-----------------|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Solar System](docs/screenshots/solar-system.png) | ![Control Station](docs/screenshots/control-station.png) |
+
+---
+
 ## Features
 
 | Page | What it does |

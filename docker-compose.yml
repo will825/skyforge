@@ -35,6 +35,9 @@ services:
     restart: unless-stopped
     ports:
       - "80:80"       # Open http://localhost in your browser
+    environment:
+      # Points nginx proxy at the backend container (Docker internal network)
+      BACKEND_URL: "http://backend:8000"
     depends_on:
       backend:
         condition: service_healthy
