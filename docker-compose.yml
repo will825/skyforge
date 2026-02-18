@@ -1,0 +1,44 @@
+services:
+
+  # ── FastAPI backend ──────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    environment:
+      # Override SQLite path to use the persistent volume
+      SQLITE_PATH: /data/skyforge.db
+      # Allow requests from the nginx frontend container
+      CORS_ORIGINS: "http://localhost,http://localhost:80"
+    volumes:
+      # Persist the SQLite database between restarts
+      - skyforge_data:/data
+      # Cache Skyfield ephemeris files so they aren't re-downloaded on every restart
+      - skyfield_cache:/tmp/skyfield-data
+    expose:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+  # ── React frontend (nginx) ───────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "80:80"       # Open http://localhost in your browser
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  skyforge_data:      # SQLite DB persisted across restarts
+  skyfield_cache:     # Skyfield DE421 ephemeris (~16 MB, downloaded once)

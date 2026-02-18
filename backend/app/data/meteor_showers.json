@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Quadrantids",
+    "peak_month": 1,
+    "peak_day": 3,
+    "peak_window_days": 1,
+    "zhr": 120,
+    "radiant_ra": 230,
+    "radiant_dec": 49,
+    "parent": "Asteroid 2003 EH1",
+    "description": "One of the strongest showers of the year, but with a very narrow peak."
+  },
+  {
+    "name": "Lyrids",
+    "peak_month": 4,
+    "peak_day": 22,
+    "peak_window_days": 2,
+    "zhr": 18,
+    "radiant_ra": 272,
+    "radiant_dec": 34,
+    "parent": "Comet C/1861 G1 Thatcher",
+    "description": "Ancient reliable shower with occasional outbursts up to 100/hr."
+  },
+  {
+    "name": "Eta Aquariids",
+    "peak_month": 5,
+    "peak_day": 6,
+    "peak_window_days": 3,
+    "zhr": 50,
+    "radiant_ra": 338,
+    "radiant_dec": -1,
+    "parent": "Halley's Comet",
+    "description": "Debris from Halley's Comet. Best seen from the southern hemisphere."
+  },
+  {
+    "name": "Perseids",
+    "peak_month": 8,
+    "peak_day": 12,
+    "peak_window_days": 2,
+    "zhr": 100,
+    "radiant_ra": 46,
+    "radiant_dec": 58,
+    "parent": "Comet 109P/Swift-Tuttle",
+    "description": "The most popular shower. Warm nights, high rates, bright fireballs."
+  },
+  {
+    "name": "Orionids",
+    "peak_month": 10,
+    "peak_day": 21,
+    "peak_window_days": 2,
+    "zhr": 25,
+    "radiant_ra": 95,
+    "radiant_dec": 16,
+    "parent": "Halley's Comet",
+    "description": "Second annual Halley shower — fast meteors with persistent trains."
+  },
+  {
+    "name": "Leonids",
+    "peak_month": 11,
+    "peak_day": 17,
+    "peak_window_days": 2,
+    "zhr": 15,
+    "radiant_ra": 152,
+    "radiant_dec": 22,
+    "parent": "Comet 55P/Tempel-Tuttle",
+    "description": "Historically famous for meteor storms. Normally modest but fast."
+  },
+  {
+    "name": "Geminids",
+    "peak_month": 12,
+    "peak_day": 14,
+    "peak_window_days": 2,
+    "zhr": 150,
+    "radiant_ra": 112,
+    "radiant_dec": 33,
+    "parent": "Asteroid 3200 Phaethon",
+    "description": "The best annual shower — highest rates, multicolored meteors, and no comet required."
+  },
+  {
+    "name": "Ursids",
+    "peak_month": 12,
+    "peak_day": 22,
+    "peak_window_days": 2,
+    "zhr": 10,
+    "radiant_ra": 217,
+    "radiant_dec": 76,
+    "parent": "Comet 8P/Tuttle",
+    "description": "Modest year-end shower radiating from Ursa Minor."
+  }
+]
